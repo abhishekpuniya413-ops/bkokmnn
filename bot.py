@@ -100,7 +100,7 @@ MECHAT_SEARCH_RETRY_SECONDS = 30
 
 # Special target: MeloGap anonymous-chat bot
 MELOGAP_BOT = '@melogap'
-MELOGAP_CONNECT_TEXT = 'به یه ناشناس وصل کن!'
+MELOGAP_CONNECT_TEXT = 'به یه ناشناس وصلم کن!'
 MELOGAP_SEARCH_BUTTONS = ('جستجوی شانسی🎲', 'جستجوی شانسی 🎲', 'جستجوی شانسی')
 MELOGAP_PROFILE_BUTTONS = ('پروفایل مخاطب', 'پروفایل مخاطب 👤', 'پروفایل')
 MELOGAP_END_BUTTONS = ('پایان چت', 'پایان چت ❌')
